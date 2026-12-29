@@ -1,0 +1,11 @@
+* text=auto eol=lf
+# Built HTML contains byte-addressed content. Preserve exact bytes across platforms.
+vendor/reader.html -text
+vendor/ocr.html -text
+vendor/notices.json -text
+public/edit.html -text
+public/scan.html -text
+*.webp -text
+*.png -text
+*.jpg -text
+public/image-import.js -text

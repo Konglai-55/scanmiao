@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "扫描喵",
+    "slug": "expo-preview",
+    "scheme": "zhijing",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/mascot.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/mascot.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "web": {
+      "favicon": "./assets/mascot.png"
+    },
+    "plugins": [
+      "expo-sharing",
+      "expo-asset",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "在扫描界面检测纸张，稳定时自动拍摄文档。",
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "在扫描界面检测纸张，稳定时自动拍摄文档。",
+          "photosPermission": "从相册选择需要扫描的文档照片。",
+          "microphonePermission": false
+        }
+      ],
+      "expo-video",
+      "expo-router",
+      "expo-image"
+    ]
+  }
+}
